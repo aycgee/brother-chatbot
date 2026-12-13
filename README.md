@@ -17,10 +17,10 @@
 ##  Features
 
 - 🇹🇷 Turkish language support
-- 🔍 RAG (Retrieval-Augmented Generation) architecture
-- 🖥️ Local AI model (Ollama Gemma2:2b)
-- 🗂️ Vector database search (ChromaDB)
-- 🌐 Web interface (Streamlit)
+-  RAG (Retrieval-Augmented Generation) architecture
+-  Local AI model (Ollama Gemma2:2b)
+-  Vector database search (ChromaDB)
+-  Web interface (Streamlit)
 
 ##  Tech Stack
 
