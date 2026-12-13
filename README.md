@@ -14,7 +14,7 @@
 
 ---
 
-## <s Features
+##  Features
 
 - 🇹🇷 Turkish language support
 - 🔍 RAG (Retrieval-Augmented Generation) architecture
@@ -22,7 +22,7 @@
 - 🗂️ Vector database search (ChromaDB)
 - 🌐 Web interface (Streamlit)
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Component | Technology |
 |---|---|
@@ -33,7 +33,7 @@
 | Web Interface | Streamlit |
 | PDF Processing | pdfplumber |
 
-## 📊 Performance
+##  Performance
 
 | Metric | Result |
 |---|---|
@@ -42,7 +42,7 @@
 | Document chunks processed | 459 |
 | Language support | Multilingual |
 
-## 👥 Contributors
+##  Contributors
 
 - **Fatma Üzel**
 - **Aycan Genç**
