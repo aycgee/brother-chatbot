@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🤖 Brother Assistant
+#  Brother Assistant
 
 **AI-powered technical support chatbot for Brother printers and scanners using RAG technology.**
 
@@ -14,7 +14,7 @@
 
 ---
 
-## 🎯 Features
+## <s Features
 
 - 🇹🇷 Turkish language support
 - 🔍 RAG (Retrieval-Augmented Generation) architecture
