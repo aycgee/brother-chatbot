@@ -16,7 +16,7 @@
 
 ##  Features
 
-- 🇹🇷 Turkish language support
+- Turkish language support
 -  RAG (Retrieval-Augmented Generation) architecture
 -  Local AI model (Ollama Gemma2:2b)
 -  Vector database search (ChromaDB)
